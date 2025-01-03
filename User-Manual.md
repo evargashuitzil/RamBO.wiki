@@ -1,4 +1,4 @@
-# The inversion method
+# About
 # Example applications
 # Download
 # File Formats
