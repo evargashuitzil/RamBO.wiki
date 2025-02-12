@@ -1,5 +1,5 @@
-# Code structure: RamBO-Light and RamBO-Full
-We split the code into two independent sections. RamBO-Light is, as the name suggests, light in the amount of code, but limited in its applicability. The light version can be used to understand how blocky Occam and RamBO function and how the results can be illustrated and interpreted. RamBO-Light only supports MT data on a uniform grid and is possibly useful to experiment with other forward models (provided the grid is uniform). RamBO-Full is our complete code and it supports MT and DC resistivity data, as well as uniform and logarithmic grids. The full version requires that one sets several input parameters in a “startup” file.
+# Code structure: 
+We recommend to download the code and store it in one central folder. The file RunMe.m contains an example of how to configure RamBO and how to provide the forward model and it’s Jacobian on an example of a marine MT data set (Gustafson et al., 2019).
 
 # How to cite this code
 
